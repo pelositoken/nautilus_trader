@@ -1,6 +1,6 @@
 # Paper test status
 
-Started: 2026-11-17 00:00:00+00:00  ·  last run: 2026-12-08 08:29:26.314957+00:00  ·  last 4h bar processed: 2026-12-08 08:00:00+00:00
+Started: 2026-11-17 00:00:00+00:00  ·  last run: 2026-12-08 12:29:48.753443+00:00  ·  last 4h bar processed: 2026-12-08 12:00:00+00:00
 
 | variation | closed | open | win rate | PF | mean R | total R | mean R (perp costs) | max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
